@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.png
+
+# Uncomment if you don't want to commit the trained model/data to git
+# models/*.pkl
+# data/*.csv
